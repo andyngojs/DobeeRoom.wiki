@@ -15,3 +15,8 @@ Các sinh viên đã/đang/sắp ra trường, tốt nghiệp.
 
 1. Yêu cầu chức năng
 2. Yêu cầu phi chức năng
+
+## Công nghệ sử dụng 
+
+Công nghệ phát triển đề tài: React, Nodejs, Expressjs, MongoDB
+<br> Ngoài ra còn sử dụng 1 vài công cụ phát triển như IDE Webstorm, Postman, Github (dùng để lưu trữ và review code),....
