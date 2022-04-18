@@ -3,6 +3,22 @@
 
 ### Descriptions: 
 Đây là một đề tài tốt nghiệp của mình. Về giới thiệu đề tài: [Intro](https://github.com/andyngojs/DobeeRoom/wiki/Intro)
-<br> Dưới đây là một số quy tắc và format chung trong quá trình làm đề tài tốt nghiệp.
 
+### Technologies
+
+FrontEnd: ReactJs, Redux, Redux-Saga, CSS Module, SASS/SCSS
+
+BackEnd: NodeJs, ExpressJS, MongoDB Cloud
+
+Third-service: Firebase (Authentication)
+
+Tools: VSCode, Webstorm, Postman
+
+### Mentors 
+Nguyen Thinh
+
+Minh Nguyen
+
+### Tutorial Teacher
+Pham Tien Huy
 
