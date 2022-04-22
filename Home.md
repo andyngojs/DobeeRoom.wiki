@@ -14,6 +14,10 @@ Third-service: Firebase (Authentication)
 
 Tools: VSCode, Webstorm, Postman
 
+### Progress
+
+Dự án được cập nhật tiến độ trên Trello: https://trello.com/b/eON22Xj7/dobeeroom
+
 ### Mentors 
 Nguyen Thinh
 
